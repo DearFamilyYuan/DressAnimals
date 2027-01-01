@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">给小熊穿衣服</string>
+    <string name="created_by">Created By Alair</string>
+
+    <!-- main menu -->
+    <string name="menu_title">给小熊穿衣服</string>
+    <string name="menu_subtitle">把衣服拖到小动物身上吧！</string>
+
+    <!-- round progress chip -->
+    <string name="round_progress">第 %1$d 关 / 共 %2$d 关</string>
+
+    <!-- praise (also spoken aloud) -->
+    <string name="praise1">穿上啦！</string>
+    <string name="praise2">正合适！</string>
+    <string name="praise3">真好看！</string>
+
+    <!-- end of session -->
+    <string name="end_title">今天真棒！</string>
+    <string name="end_subtitle">明天再来玩吧！</string>
+    <string name="end_again">点一点，再玩一次</string>
+
+    <!-- time-up reminder -->
+    <string name="time_up">时间到啦！</string>
+    <string name="time_up_sub">休息一下眼睛吧～</string>
+</resources>
