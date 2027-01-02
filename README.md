@@ -83,7 +83,15 @@ design.
 
 - `gen_sounds.py` - synthesizes the six sound effects (pure stdlib)
 - `gen_voice.py` - synthesizes the bilingual voice lines with MiMo TTS
-  (`MIMO_TTS=/path/to/mimo_tts.py python3 scripts/gen_voice.py`)
+  (`MIMO_TTS=/path/to/mimo_tts.py python3 scripts/gen_voice.py`).
+  **You never need this to build or play the game**: every synthesized
+  wav is already committed under `res/raw*/`, so a plain gradle build
+  works out of the box. The script is only for regenerating lines after
+  editing its `LINES` table, and it needs a TTS service that is NOT
+  part of this repository (its CLI path comes from the `MIMO_TTS`
+  environment variable - no credentials are stored here). Without a
+  TTS, drop any 44.1 kHz mono wav with the same file name into
+  `res/raw/` (English) and `res/raw-zh/` (Chinese).
 
 ## Sound credits
 
